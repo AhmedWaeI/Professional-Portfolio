@@ -58,7 +58,6 @@ export default function Home() {
             <h1>{person.name}</h1>
             <p>{home.headline}</p>
           </div>
-          <Image src="/images/ahmed.jpg" alt="Ahmed Wael" width={96} height={96} priority />
         </div>
         <p>{home.subline}</p>
         <nav className={styles.links} aria-label="Contact">
