@@ -55,7 +55,7 @@ const home = {
   label: "Home",
   title: `${person.name}, ${person.role}`,
   description: "Software engineer in Cairo working with Node.js, TypeScript, React, PostgreSQL and Flutter.",
-  headline: <>I build the backend, the web app and the mobile app.</>,
+  headline: <>Software engineer for backend, web and mobile.</>,
   featured: {
     display: false,
     title: <></>,
@@ -63,10 +63,9 @@ const home = {
   },
   subline: (
     <>
-      I’m Ahmed Wael, a software engineer in Cairo. At LynkFlow I work on a
-      real-estate platform with Node.js, TypeScript, PostgreSQL and React.
-      Before that I was the only Flutter developer on an app released on
-      Google Play.
+      I work on a multi-tenant real-estate platform at LynkFlow, using Node.js,
+      TypeScript, PostgreSQL and React. Before that I was the only Flutter
+      developer on an app released on Google Play.
     </>
   ),
 };
