@@ -53,20 +53,20 @@ const home = {
   path: "/",
   image: "/images/og/home.jpg",
   label: "Home",
-  title: `${person.name}'s Portfolio`,
-  description: `Portfolio website showcasing my work as a ${person.role}`,
-  headline: <>Bringing products to life through thoughtful code</>,
+  title: `${person.name}, ${person.role}`,
+  description: "Software engineer in Cairo working with Node.js, TypeScript, React, PostgreSQL and Flutter.",
+  headline: <>I build the backend, the web app and the mobile app.</>,
   featured: {
     display: false,
     title: <></>,
-    href: "/work/building-once-ui-a-customizable-design-system",
+    href: "/work/ai-outing-planner",
   },
   subline: (
     <>
-      I’m Ahmed, a software engineer building scalable web, mobile, and cloud
-      solutions,
-      <br /> I work with React, Flutter, Node.js, .NET, and Django, and explore
-      AI and data science in my spare time.
+      I’m Ahmed Wael, a software engineer in Cairo. At LynkFlow I work on a
+      real-estate platform with Node.js, TypeScript, PostgreSQL and React.
+      Before that I was the only Flutter developer on an app released on
+      Google Play.
     </>
   ),
 };
@@ -75,7 +75,7 @@ const about = {
   path: "/about",
   label: "About",
   title: `About – ${person.name}`,
-  description: `Meet ${person.name}, ${person.role} from ${person.location}`,
+  description: `Meet ${person.name}, ${person.role} in Cairo, Egypt`,
   tableOfContent: {
     display: true,
     subItems: false,
@@ -92,10 +92,10 @@ const about = {
     title: "Introduction",
     description: (
       <>
-        Ahmed is a Cairo-based software engineer passionate about turning
-        complex problems into robust, user-friendly applications. His work
-        bridges web, mobile, and cloud platforms, blending full-stack
-        development, data-driven insights, and the latest in AI technologies.
+        I’m a software engineer in Cairo with a computer engineering degree from
+        Ain Shams University (GPA 3.35 / 4). I work across the backend, the web
+        app and the mobile app, and I like owning a feature from the database to
+        the screen. I also build AI agents and browser tools in my own time.
       </>
     ),
   },
@@ -104,48 +104,73 @@ const about = {
     title: "Work Experience",
     experiences: [
       {
+        company: "LynkFlow",
+        timeframe: "Aug 2026 - Present",
+        role: "Associate Software Engineer",
+        achievements: [
+          <>
+            Built the user-management service (Node.js, Express, TypeScript,
+            PostgreSQL) for a multi-tenant real-estate platform, and the
+            organization module across backend and React.
+          </>,
+          <>
+            Implemented the brokerage onboarding workflow across three services:
+            company verification, KYC, approvals and contract signing.
+          </>,
+          <>
+            Delivered a 23-story client-lead epic with lead routing, duplicate
+            detection, expiry and renewal rules, and SLA tracking.
+          </>,
+          <>
+            Test with Jest, Supertest, React Testing Library and Playwright,
+            shipping through GitHub Actions with coverage gates.
+          </>,
+        ],
+        images: [],
+      },
+      {
         company: "SOULCHI International",
         timeframe: "Oct 2024 - May 2025",
         role: "Junior FullStack Developer",
 
         achievements: [
           <>
-            Actively contributed as a Flutter developer, enhancing UI/UX and app
-            functionality.
+            Sole Flutter developer on a live Google Play app, from first commit
+            to production release.
           </>,
           <>
-            Developed unit tests for all pages and integration tests to ensure
-            application reliability and performance.
+            Set up testing from zero: 70+ unit and integration tests covering
+            every page and core function.
           </>,
           <>
             Assisted extensively with Firebase integration and explored AI
-            technologies like LangChain and Langraph.
+            technologies like LangChain and LangGraph.
           </>,
         ],
         images: [
           // optional: leave the array empty if you don't want to display images
           {
             src: "/images/projects/project-02/soulchi1.jpeg",
-            alt: "Once UI Project",
+            alt: "Soulchi app screen",
             width: 9,
             height: 16,
           },
           {
             src: "/images/projects/project-02/soulchi2.jpeg",
-            alt: "Once UI Project",
+            alt: "Soulchi app screen",
             width: 9,
             height: 16,
           },
           {
             src: "/images/projects/project-02/soulchi3.jpeg",
-            alt: "Once UI Project",
+            alt: "Soulchi app screen",
             width: 9,
             height: 16,
           },
 
           {
             src: "/images/projects/project-02/soulchi5.jpeg",
-            alt: "Once UI Project",
+            alt: "Soulchi app screen",
             width: 9,
             height: 16,
           },
@@ -197,7 +222,7 @@ const about = {
           <>
             Crafted a machine learning model to predict song popularity by
             scraping song data from Spotify APIs, extracting audio features from
-            choruses, and performing data analysis with accuracy of 73%.
+            choruses, and raising accuracy from 50% to 75%.
           </>,
           <>
             Built a website with Spotify integration that classifies
@@ -214,9 +239,9 @@ const about = {
     title: "Studies",
     institutions: [
       {
-        name: "Faculty of Engineering Ainshams University",
+        name: "Ain Shams University, Faculty of Engineering",
         description: (
-          <>Bachelor of Science in Computer and Systems Engineering.</>
+          <>B.S. in Computer Engineering, 2020 to 2025. GPA 3.35 / 4.</>
         ),
       },
       {
@@ -226,7 +251,7 @@ const about = {
             Algorithms, Database, Advanced Database Systems, Machine Learning
             and Pattern Recognition, Design of Compilers, Artificial
             Intelligence, Operating Systems, Computer Networks, Big-Data
-            Analytics, Software Design Patterns .
+            Analytics, Software Design Patterns.
           </>
         ),
       },
@@ -238,30 +263,22 @@ const about = {
     skills: [
       {
         title: "Programming Languages",
-        description: <> C, C++, Java, JavaScript, Dart, Python.</>,
-        // optional: leave the array empty if you don't want to display images
-        images: [
-          {},
-          {
-            src: "/images/projects/project-01/cover-03.jpg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
-        ],
-      },
-      {
-        title: "FrameWorks",
-        description: <>React, VueJs, Django, NodeJs, Flutter, ASP.Net</>,
+        description: <>TypeScript, JavaScript, Python, Dart, C++, Java</>,
         // optional: leave the array empty if you don't want to display images
         images: [],
       },
       {
-        title: "Others",
+        title: "Frameworks",
+        description: <>Node.js, Express, NestJS, React, Flutter, ASP.NET, Django</>,
+        // optional: leave the array empty if you don't want to display images
+        images: [],
+      },
+      {
+        title: "Databases, cloud and tools",
         description: (
           <>
-            HTML, CSS, Jquery, Bootstrap, Tailwind, SQL, MachineLearning, Data
-            Science, Langchain, Langgraph.
+            PostgreSQL, MongoDB, Docker, AWS, GitHub Actions, Jest, Playwright,
+            Tailwind CSS, LangChain, LangGraph, scikit-learn.
           </>
         ),
         // optional: leave the array empty if you don't want to display images
@@ -271,8 +288,8 @@ const about = {
         title: "Concepts",
         description: (
           <>
-            RESTful APIs, gRPC, Software Design Patterns, Object Oriented
-            Programming, Data Structures.
+            Microservices, Multi-tenancy, RBAC, RESTful APIs, gRPC, Design
+            Patterns, OOP, Data Structures.
           </>
         ),
         images: [],
@@ -294,7 +311,7 @@ const work = {
   path: "/work",
   label: "Work",
   title: `Projects – ${person.name}`,
-  description: `Software engineering and AI projects by ${person.name} — building robust apps, smart systems, and seamless user experiences.`,
+  description: `Mobile, web, cloud and AI projects by ${person.name}.`,
   // Create new project pages by adding a new .mdx file to app/blog/posts
   // All projects will be listed on the /home and /work routes
 };

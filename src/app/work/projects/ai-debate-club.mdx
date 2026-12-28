@@ -1,0 +1,35 @@
+---
+title: "AI Debate Club"
+publishedAt: "2026-08-23"
+summary: "A Chrome extension that sends one question to ChatGPT, Grok, Gemini and DeepSeek, makes them challenge each other's answers, and ends with a judge's verdict."
+images:
+  - "/images/projects/ai-debate-club/cover.jpg"
+team:
+  - name: "Ahmed Wael"
+    role: "Software Engineer"
+    avatar: "/images/avatar.jpg"
+    linkedIn: "https://www.linkedin.com/in/ahmedwaels/"
+link: "https://ai-debate-club-wheat.vercel.app"
+---
+
+## Overview
+
+Asking several AI assistants the same question gives you several answers and no way to choose between them. AI Debate Club puts the assistants in one structured debate and returns a single documented answer.
+
+It works inside the browser tabs you are already logged in to.
+
+## How a debate runs
+
+- **Opening answers**: each assistant gets the question on its own, so the first answer does not influence the others.
+- **Rebuttals**: the assistants challenge, defend and correct each other's claims over several rounds.
+- **Cross-examination**: you can object to a specific assistant, and your objection becomes part of the debate.
+- **Verdict**: ChatGPT acts as the judge, reads the whole discussion and writes the final answer.
+
+## Technologies Used
+
+- **JavaScript and Chrome Extension APIs**: background script, side panel and content scripts.
+- **Tab injection**: content scripts write the prompt into each assistant's page and read the reply back.
+
+## Source
+
+The code is on [GitHub](https://github.com/AhmedWaeI/ai-debate-club-extension).
