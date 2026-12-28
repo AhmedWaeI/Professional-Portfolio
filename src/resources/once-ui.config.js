@@ -12,8 +12,8 @@ const routes = {
 };
 
 const display = {
-  location: true,
-  time: true,
+  location: false,
+  time: false,
   themeSwitcher: true
 };
 
@@ -24,10 +24,10 @@ const protectedRoutes = {
 };
 
 // Import and set font for each variant
-import { Bricolage_Grotesque, Geist } from "next/font/google";
+import { Geist } from "next/font/google";
 import { Geist_Mono } from "next/font/google";
 
-const heading = Bricolage_Grotesque({
+const heading = Geist({
   variable: "--font-heading",
   subsets: ["latin"],
   display: "swap",
@@ -61,7 +61,7 @@ const fonts = {
 // default customization applied to the HTML in the main layout.tsx
 const style = {
   theme: "system", // dark | light | system
-  neutral: "slate", // sand | gray | slate | custom
+  neutral: "gray", // sand | gray | slate | custom
   brand: "blue", // blue | indigo | violet | magenta | pink | red | orange | yellow | moss | green | emerald | aqua | cyan | custom
   accent: "blue", // blue | indigo | violet | magenta | pink | red | orange | yellow | moss | green | emerald | aqua | cyan | custom
   solid: "contrast", // color | contrast

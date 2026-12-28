@@ -55,7 +55,7 @@ const home = {
   label: "Home",
   title: `${person.name}, ${person.role}`,
   description: "Software engineer in Cairo working with Node.js, TypeScript, React, PostgreSQL and Flutter.",
-  headline: <>Software engineer for backend, web and mobile.</>,
+  headline: <>Software engineer in Cairo</>,
   featured: {
     display: false,
     title: <></>,
@@ -128,9 +128,9 @@ const about = {
         images: [],
       },
       {
-        company: "SOULCHI International",
+        company: "Soulchi International",
         timeframe: "Oct 2024 - May 2025",
-        role: "Junior FullStack Developer",
+        role: "Junior Full-Stack Developer",
 
         achievements: [
           <>
@@ -177,8 +177,8 @@ const about = {
       },
       {
         company: "Techsa",
-        timeframe: "July 2024 - September 2024",
-        role: "FullStack Engineer Intern",
+        timeframe: "Jul 2024 - Sep 2024",
+        role: "Full-Stack Engineer Intern",
         achievements: [
           <>
             Contributed to the development of the Merge application, focusing on
@@ -193,7 +193,7 @@ const about = {
       },
       {
         company: "Global Brands Group",
-        timeframe: "July 2024 - September 2024",
+        timeframe: "Jul 2024 - Sep 2024",
         role: "Cloud Engineer Intern",
         achievements: [
           <>
@@ -215,7 +215,7 @@ const about = {
       },
       {
         company: "Technocolabs",
-        timeframe: "July 2023 - September 2023",
+        timeframe: "Jul 2023 - Sep 2023",
         role: "Data Analysis Intern",
         achievements: [
           <>
