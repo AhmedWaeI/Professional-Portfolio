@@ -97,7 +97,7 @@ export default function Home() {
         </div>
         <div className={styles.photo}>
           <Image
-            src="/images/ahmed-blue.jpg"
+            src="/images/ahmed.jpg"
             alt="Ahmed Wael"
             fill
             priority
