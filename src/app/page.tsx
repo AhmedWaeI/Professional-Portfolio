@@ -52,19 +52,40 @@ export default function Home() {
         }}
       />
 
-      <section className={styles.intro}>
-        <div className={styles.who}>
-          <div>
-            <h1>{person.name}</h1>
-            <p>{home.headline}</p>
-          </div>
-        </div>
-        <p>{home.subline}</p>
-        <nav className={styles.links} aria-label="Contact">
-          <a href={`mailto:${person.email}`}>Email</a>
+      <section>
+        <h1>{home.headline}</h1>
+        <p className={styles.lead}>{home.subline}</p>
+        <div className={styles.actions}>
+          <a className={styles.primary} href={`mailto:${person.email}`}>
+            Get in touch
+          </a>
           <a href="https://github.com/AhmedWaeI">GitHub</a>
           <a href="https://www.linkedin.com/in/ahmedwaels/">LinkedIn</a>
-        </nav>
+        </div>
+      </section>
+
+      <section>
+        <h2>Selected work</h2>
+        <div className={styles.projects}>
+          {featured.map((project, index) => (
+            <Link key={project.slug} href={`/work/${project.slug}`}>
+              <div className={styles.cover}>
+                <Image
+                  src={project.metadata.images[0]}
+                  alt=""
+                  fill
+                  priority={index === 0}
+                  sizes={
+                    index === 0 ? "(max-width: 768px) 100vw, 1080px" : "(max-width: 768px) 100vw, 530px"
+                  }
+                />
+              </div>
+              <h3>{project.metadata.title}</h3>
+              <p>{project.metadata.summary}</p>
+              <span className={styles.tech}>{project.tech}</span>
+            </Link>
+          ))}
+        </div>
       </section>
 
       <section>
@@ -72,43 +93,15 @@ export default function Home() {
         <ol className={styles.jobs}>
           {about.work.experiences.map((job) => (
             <li key={job.company}>
-              <span className={styles.when}>{job.timeframe}</span>
+              <h3>{job.company}</h3>
               <div>
-                <h3>
-                  {job.role}, {job.company}
-                </h3>
+                <strong>{job.role}</strong>
                 <p>{JOB_SUMMARY[job.company]}</p>
               </div>
+              <span>{job.timeframe}</span>
             </li>
           ))}
         </ol>
-      </section>
-
-      <section>
-        <h2>Projects</h2>
-        <ul className={styles.projects}>
-          {featured.map((project) => (
-            <li key={project.slug}>
-              <Link href={`/work/${project.slug}`}>
-                <Image
-                  src={project.metadata.images[0]}
-                  alt=""
-                  width={416}
-                  height={234}
-                  sizes="(max-width: 768px) 100vw, 208px"
-                />
-                <div>
-                  <h3>{project.metadata.title}</h3>
-                  <p>{project.metadata.summary}</p>
-                  <span className={styles.tech}>{project.tech}</span>
-                </div>
-              </Link>
-            </li>
-          ))}
-        </ul>
-        <Link href="/work" className={styles.all}>
-          All projects
-        </Link>
       </section>
 
       <section>
@@ -121,14 +114,6 @@ export default function Home() {
             </div>
           ))}
         </dl>
-      </section>
-
-      <section>
-        <h2>Education</h2>
-        <p>
-          <strong>B.S. in Computer Engineering</strong>, Ain Shams University, 2020 to 2025. GPA
-          3.35 / 4.
-        </p>
       </section>
     </div>
   );

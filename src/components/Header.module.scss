@@ -1,27 +1,39 @@
-@use "./breakpoints.scss" as breakpoints;
+.header {
+  width: 100%;
+  max-width: 72rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.5rem;
+  font-size: 1rem;
 
-.position {
-    position: sticky;
-    top: 0;
-}
+  nav {
+    display: flex;
+    align-items: center;
+    gap: clamp(0.75rem, 3vw, 1.75rem);
+  }
 
-.mask {
-    pointer-events: none;
-    backdrop-filter: blur(0.5rem);
-    background: linear-gradient(to bottom, var(--page-background), var(--static-transparent));
-    mask-image: linear-gradient(rgba(0,0,0) 25%, rgba(0, 0, 0, 0) 100%);
-    mask-size: 100% 100%;
-}
+  a {
+    margin: 0;
+    padding: 0.25rem 0;
+    color: var(--neutral-on-background-strong);
+    text-decoration: none;
 
-@media (max-width: breakpoints.$s) {
-    .position {
-        top: auto;
-        position: fixed;
-        bottom: var(--static-space-24);
+    &:hover,
+    &[aria-current="page"] {
+      text-decoration: underline;
+      text-underline-offset: 0.35em;
+      text-decoration-thickness: 2px;
     }
+  }
 
-    .mask {
-        transform: rotate(180deg);
-        bottom: 0;
+  .name {
+    font-weight: 650;
+    white-space: nowrap;
+
+    &:hover {
+      text-decoration: none;
     }
+  }
 }

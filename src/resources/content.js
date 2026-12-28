@@ -55,7 +55,7 @@ const home = {
   label: "Home",
   title: `${person.name}, ${person.role}`,
   description: "Software engineer in Cairo working with Node.js, TypeScript, React, PostgreSQL and Flutter.",
-  headline: <>Software engineer in Cairo</>,
+  headline: <>Software engineer building backends, web and mobile apps.</>,
   featured: {
     display: false,
     title: <></>,
