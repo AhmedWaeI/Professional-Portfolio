@@ -1,4 +1,7 @@
 .header {
+  /* Keep the menu above the fixed page background, which otherwise takes the clicks */
+  position: relative;
+  z-index: 9;
   width: 100%;
   max-width: 72rem;
   display: flex;
